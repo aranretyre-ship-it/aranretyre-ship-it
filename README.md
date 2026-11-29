@@ -1,4 +1,4 @@
-# Всем привет! Я aranretyre-ship-it 👋
+aranretyre-ship-it
 
 
 ## 🛠 Технологии, которые я изучаю:
